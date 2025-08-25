@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andhika Eka Santosa</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo"><span class="text-purple">Andhika</span>Eka</div>
+    <nav id="nav-links" class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#certificates">Certificate</a>
+      <a href="#projects">Project</a>
+      <a href="#skills">Skills</a>
+      <a href="https://wa.link/doau68" class="contact-btn">Contact Me</a>
+    </nav>
+    <div class="burger" id="burger">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero-text">
+      <h4>Hello, everyone</h4>
+      <h1>I'am <span class="text-purple">Andhika Eka Santosa</span></h1>
+      <p class="subtitle">Fullstack Developer</p>
+      <div class="divider"></div>
+      <p class="description">
+        A dedicated vocational high school student at SMK Raden Umar Said Kudus with a strong interest in software
+        development. Skilled in mobile, web, backend, and game programming. Demonstrates effective teamwork,
+        a proactive approach to problem-solving, and a commitment to writing clean, efficient code.
+      </p>
+      <div class="buttons">
+        <a href="https://drive.google.com/file/d/1zaqtFuli9_nLUeaY7M0mk7zdfTY4GQ2I/view?usp=sharing" class="btn purple">Download CV</a>
+        <a href="#" class="btn outline">More</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="asset/andhika.png" alt="Andhika Eka Santosa" />
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about-section">
+    <h2 class="section-title">About Me</h2>
+    <p class="about-description">
+      I am a passionate fullstack developer with a keen interest in creating innovative software solutions. My journey
+      in technology began during my school years, where I developed a strong foundation in programming and
+      problem-solving. Below is a timeline of my educational path and key milestones.
+    </p>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>2014 - Elementary School</h3>
+          <p>Began my academic journey at SD Cahaya Nur Kudus, where I developed a curiosity for technology and basic
+            computer skills.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>2020 - Junior High School</h3>
+          <p>Attended SMP Masehi Kudus, where I started exploring coding and participated in my first school tech
+            project.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>2023 - Vocational High School</h3>
+          <p>Currently studying at SMK Raden Umar Said Kudus, specializing in software development and earning multiple
+            certifications.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>2025 - Intern at PT Hartono Istana Teknologi (POLYTRON)</h3>
+          <p>Currently intern at Polytron Indonesia as Fullstack Developer on R&D Departments</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section id="certificates" class="certificate-section">
+    <h2 class="section-title">Certificates</h2>
+    <div class="certificates">
+      <div class="certificate-card" onclick="openModal('asset/ai.png', 'Artificial Intelligence', 'Dicoding - 2024')">
+        <img src="asset/ai.png" alt="AI Certificate" height="200" />
+        <div class="certificate-info">
+          <h4>Artificial Intelligence</h4>
+          <p>Dicoding - 2024</p>
+        </div>
+      </div>
+      <div class="certificate-card"
+        onclick="openModal('asset/dasarpemrograman.png', 'Dasar Pemrograman', 'Dicoding - 2024')">
+        <img src="asset/dasarpemrograman.png" alt="Dasar Pemrograman" />
+        <div class="certificate-info">
+          <h4>Dasar Pemrograman</h4>
+          <p>Dicoding - 2024</p>
+        </div>
+      </div>
+      <div class="certificate-card" onclick="openModal('asset/fe.png', 'Frontend Developer', 'Dicoding - 2024')">
+        <img src="asset/fe.png" alt="Frontend Certificate" />
+        <div class="certificate-info">
+          <h4>Frontend Developer</h4>
+          <p>Dicoding - 2024</p>
+        </div>
+      </div>
+      <div class="certificate-card" onclick="openModal('asset/flutter.png', 'Flutter Developer', 'Dicoding - 2024')">
+        <img src="asset/flutter.png" alt="Flutter Certificate" />
+        <div class="certificate-info">
+          <h4>Flutter Developer</h4>
+          <p>Dicoding - 2024</p>
+        </div>
+      </div>
+      <div class="certificate-card" onclick="openModal('asset/js.png', 'JavaScript', 'Dicoding - 2024')">
+        <img src="asset/js.png" alt="JavaScript Certificate" />
+        <div class="certificate-info">
+          <h4>JavaScript</h4>
+          <p>Dicoding - 2024</p>
+        </div>
+      </div>
+      <div class="certificate-card"
+        onclick="openModal('asset/techcomfest.png', 'Techcomfest Finalist', 'Techcomfest - 2024')">
+        <img src="asset/techcomfest.png" alt="Techcomfest Certificate" />
+        <div class="certificate-info">
+          <h4>Techcomfest</h4>
+          <p>Polinnes - 2024</p>
+        </div>
+      </div>
+      <div class="certificate-card" onclick="openModal('asset/web.png', 'Web Development', 'Dicoding - 2024')">
+        <img src="asset/web.png" alt="Web Certificate" />
+        <div class="certificate-info">
+          <h4>Web Development</h4>
+          <p>Dicoding - 2024</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img class="modal-content" id="modal-img" />
+      <div class="modal-caption">
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="project-section">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="asset/posdchubite.png" alt="Project 1">
+        <div class="project-info">
+          <h3>POS Restaurant System</h3>
+          <p>Complete cashier system with thermal printing, product management, order queue, and finance reports.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="asset/chamartin.png" alt="Project 2">
+        <div class="project-info">
+          <h3>Chamartin Course</h3>
+          <p>Programming course for indonesian student. Website that used for techcomfest competition</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="asset/bankjateng.png" alt="Project 2">
+        <div class="project-info">
+          <h3>Bank Jateng</h3>
+          <p>Developed a web-based e-Branch system for Bank Jateng Syariah using Laravel 11 focused on
+            three core services: Deposits, Savings, and Financing.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="asset/smkraden.png" alt="Project 2">
+        <div class="project-info">
+          <h3>SMK Raden Umar Said Kudus</h3>
+          <p>Developed a web-based student management, class management, and department management</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills-section">
+  <h2 class="section-title">Skills</h2>
+  <div class="skills-container">
+    <div class="skill-category">
+      <h3 class="category-title">Frontend</h3>
+      <div class="skill-items">
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" class="skill-logo">HTML</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" class="skill-logo">CSS</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="skill-logo">JavaScript</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" class="skill-logo">ReactJS</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="TailwindCSS" class="skill-logo">TailwindCSS</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" class="skill-logo">Bootstrap</div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <h3 class="category-title">Backend</h3>
+      <div class="skill-items">
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" class="skill-logo">PHP</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" alt="Laravel" class="skill-logo">Laravel (REST API)</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" class="skill-logo">MySQL</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" class="skill-logo">Node.js (Basic)</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" class="skill-logo">Express (Basic)</div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <h3 class="category-title">Mobile</h3>
+      <div class="skill-items">
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" class="skill-logo">Flutter</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" class="skill-logo">Dart</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" class="skill-logo">Firebase (Auth, Firestore)</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Android" class="skill-logo">Custom UI</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" class="skill-logo">Android Studio</div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <h3 class="category-title">Web</h3>
+      <div class="skill-items">
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" class="skill-logo">ReactJS (SPA, UI Komponen)</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="TailwindCSS" class="skill-logo">TailwindCSS</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="Responsive Design" class="skill-logo">Responsive Design</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="Deployment" class="skill-logo">Deployment (Cpanel, github.io)</div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <h3 class="category-title">Tools</h3>
+      <div class="skill-items">
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="skill-logo">Git & GitHub</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" class="skill-logo">VS Code</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" class="skill-logo">Figma</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" class="skill-logo">Postman</div>
+        <div class="skill-item"><img src="https://www.apachefriends.org/images/xampp-logo-ac950edf.svg" alt="XAMPP" class="skill-logo">XAMPP</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL Workbench" class="skill-logo">MySQL Workbench</div>
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase Console" class="skill-logo">Firebase Console</div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <h3 class="category-title">Other</h3>
+      <div class="skill-items">
+        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" class="skill-logo">Arduino (IoT)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>About Me</h3>
+      <p>A dedicated fullstack developer from SMK Raden Umar Said Kudus, passionate about creating innovative software solutions.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p>Email: andhikaeka311@gmail.com</p>
+      <p>Phone: 085656596197</p>
+    </div>
+    <div class="footer-section">
+      <h3>Follow Me</h3>
+      <div class="social-links">
+        <a href="https://github.com/andhikaeka3333333" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" class="social-icon"></a>
+        <a href="https://www.linkedin.com/in/andhika-eka-santosa-852b25281/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" class="social-icon"></a>
+        <a href="https://instagram.com/andh.10" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/instagram.svg" alt="Instagram" class="social-icon"></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Andhika Eka Santosa. All rights reserved.</p>
+  </div>
+</footer>
+
+</html>
